@@ -1,0 +1,21 @@
+ORDER BY sorts the results
+LIMIT restricts how many rows come back (useful if table has thousand of rows)
+
+SORT DIRECTIONS
+ASC  - ascending  (A+Z, 1+9) - default
+DESC - descending (Z+A, 9+1)
+
+--FULL CODE [Example]
+--Sort by price, cheapest first 
+SELECT name, price FROM products
+ORDER BY price ASC;
+
+--Most expensive first, show top 2
+SELECT name, price FROM products
+ORDER BY price DESC
+LIMIT 2;
+
+--skip first row, get next 2 (pagination)
+SELECT name FROM products
+ORDER BY name
+LIMIT 2 OFFSET 1; -- Skip 1 row

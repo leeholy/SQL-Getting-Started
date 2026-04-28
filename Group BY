@@ -1,0 +1,22 @@
+GROUP BY - group rows that share the same value in a column, then it applies and aggregate to each group
+get summaries like "total sales per category" , "number of products per type"
+
+RULE TO REMEMBER
+Every column in SELECT must either:
+1. Be inside an aggregate (COUNT, SUM, etc...)
+2. 0R appear in the GROUP BY clause
+
+!!! Breaking this rule causes an error
+
+
+--Full Code [Example]
+--Count products per category 
+SELECT category, COUNT(*) AS num_products
+FROM products
+GROUP BY category;
+
+--Average price per category, highest first
+SELECT category, ROUND(AVG(price), 2) AS avg_price
+FROM products
+GROUP BY category
+ORDER BY avg_price DESC;

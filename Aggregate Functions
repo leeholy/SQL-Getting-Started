@@ -1,0 +1,23 @@
+Aggregate Functions - Summarize many rows into one result
+Foundation for reports and analytics
+
+FIVE ESSENTIAL AGGREGATES
+1. COUNT(*) - number of rows 
+2. SUM(col) - total of numeric column
+3. AVG(col) - mean average
+4. MIN(col) - smallest value
+5. MAX(col) - largest value
+
+--Full Code [Example]
+--Count all products
+SELECT COUNT(*) AS total_products FROM products;
+
+--Total inventory value \
+SELECT SUM(price) AS total_value FROM products;
+
+--Average, min and max price together 
+SELECT 
+ROUND(AVG(price), 2) AS avg_price,
+MIN(price)           AS min_price,
+MAX(price)           AS max_price
+FROM products;

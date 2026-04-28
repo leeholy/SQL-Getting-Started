@@ -1,0 +1,24 @@
+WHERE - filter which rows are returned
+only rows where the condition is TRUE are include
+combine conditions with AND / OR 
+
+COMPARISON OPERATIONS
+= equal to 
+<> or != not equal 
+<    less than,  > greater than
+LIKE 'A%' pattern matching 
+in (a,b) matches any in list 
+BETWEEN a AND b range check
+
+--FULL CODE [EXAMPLE]
+--Products that cost more than 20
+SELECT * FROM products 
+WHERE price > 20;
+
+--Combine conditions with AND 
+SELECT name, price FROM products
+WHERE price > 20 AND in_stock = TRUE;
+
+--LIKE: find names that start with 'U' 
+SELECT name FROM products
+WHERE name LIKE 'U%' -- % is anything after

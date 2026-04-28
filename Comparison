@@ -1,0 +1,9 @@
+Works differently or needs changes:
+
+Concept	            PostgreSQL	                    MySQL
+Auto-increment ID	SERIAL	                        INT AUTO_INCREMENT
+String quotes	    Single quotes only 'text'	    Single or double quotes "text"
+Boolean values	    TRUE / FALSE	                1 / 0 (or TRUE/FALSE in newer versions)
+Case sensitivity	LIKE is case-sensitive,         LIKE is case-insensitive by default
+                    ILIKE for insensitive	
+Connect to DB	    \c dbname (psql meta-command)	USE dbname;

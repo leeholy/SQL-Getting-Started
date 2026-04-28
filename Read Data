@@ -1,0 +1,19 @@
+SELECT - reads data from a table_name
+Does not change your data
+
+SYNTAX PATTERN 
+SELECT column1, column2 FROM table_name;
+
+--Full Code [Example]
+--Select ALL columns from products
+SELECT * FROM products;
+
+--Select only specific columns 
+SELECT name, price FROM products;
+
+--Give a column a friendly alias using AS
+SELECT 
+name    AS  product_name,
+price   AS  price_myr,
+in_stock 
+FROM products;

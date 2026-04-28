@@ -1,0 +1,14 @@
+DDL (Data Definition Language) define the structure of the database 
+CREATE DATABASE creates a new database
+once per project
+
+
+SYNTAX PATTERN 
+CREATE DATABASE database_name;
+
+--Create a new database called 'shop' 
+CREATE DATABASE shop;
+
+--To start using it, connect to it:
+\c shop --shortform for \connect shop 
+

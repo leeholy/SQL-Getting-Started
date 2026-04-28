@@ -1,0 +1,23 @@
+DELETE - removes rows from a table completely. 
+!!! Like UPDATE, always use WHERE, if not all rows will be DELETE
+
+DIFFERENCE FROM DROP 
+DELETE     - removes rows (data), keeps the table
+TRUNCATE   - removes all rows fast, keeps the table
+DROP TABLE - deletes the table structure and ALL data
+
+--Full Code [Example]
+--Delete a specific product by id 
+DELETE FROM products 
+WHERE id = 4;
+
+--Delete all out-of-stock items
+DELETE FROM products
+WHERE in_stock = FALSE;
+
+--!!! Alert: This deletes ALL rows
+DELETE FROM products;
+
+--Use TRUNCATE if really mean it
+TRUNCATE products; --faster for clearing all rows 
+

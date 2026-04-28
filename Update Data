@@ -1,0 +1,21 @@
+UPDATE - Modifies existing rows *Always use a WHERE
+!!! if forget, every row in the table will be change
+
+IMPORTANT RULE
+Always include WHERE with UPDATE,
+Without it - ALL rows will update
+Test with SELECT first to confirm which rows will be affected
+
+--Full Code [Example]
+--GOOD HABIT: Check rows before updating 
+SELECT * FROM products WHERE name = 'Desk Lamp';
+
+--Update the price of Desk Lamp
+UPDATE products 
+SET price = 39.99
+WHERE name = 'Desk Lamp';
+
+--Update multiple columns at once 
+UPDATE products
+SET price = 39.99, in_stock = TRUE
+WHERE id = 4; --Safer to use id

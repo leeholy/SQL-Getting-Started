@@ -1,0 +1,20 @@
+TABLES - where data lives
+Each columns has a name and a data TYPES
+
+
+COMMON DATA TYPES
+INT - whole numbers (1, 42, 100)
+VARCHAR(n) - Text up to n characters
+TEXT - unlimited text 
+DECIMAL(p,s) - precise numbers (price)
+BOOLEAN - true or false 
+TIMESTAMP - date + time 
+
+--Full Code
+CREATE TABLE products (
+    id          SERIAL          PRIMARY KEY,     --auto increment ID 
+    name        Varchar(100)    NOT NULL,        --required field 
+    price       DECIMAL(10,2)   NOT NULL,        --eg, 19.99
+    category    VARCHAR(50),                     --optional
+    in_stock    BOOLEAN         DEFAULT TRUE     --default value
+);

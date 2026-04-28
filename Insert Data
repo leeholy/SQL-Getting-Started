@@ -1,0 +1,18 @@
+DML (DATA MANIPULATION LANGUAGE) - commands add, change or delete DATA
+INSERT INTO adds new rows to a table 
+can insert one row or multiple at once
+
+SYNTAX PATTERN 
+INSERT INTO table (col1, col2) VALUES (val1, val2);
+
+--FULL CODE 
+--Insert a single product 
+INSERT INTO products (name, price, category)
+VALUES ('Wireless Mouse', 29.99, 'Electronics');
+
+--Insert multiple rows 
+INSERT INTO products (name, price, category, in_stock)
+VALUES
+        ('USB-C Hub'    ,  49.99   , 'Electronics' , TRUE),
+        ('Notebook A5'  ,   5.99   , 'Stationery'  , TRUE),
+        ('Desk Lamp'    ,  34.50   , 'Furniture'   , FALSE);
